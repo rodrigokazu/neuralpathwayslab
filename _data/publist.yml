@@ -34,6 +34,15 @@
     display: "Submitted to Network Neuroscience (2026). Preprint: arXiv:2408.02625"
   highlight: 1
 
+- title: "Defining spinal cord injury at single cell spatial resolution in mice and humans"
+  image:
+  description: We map the cells of injured mouse and human spinal cord across space and time, combining Xenium spatial transcriptomics with single-cell reference data through optimal transport (the DOT package). The study identifies cell subtypes and their interactions across injury zones.
+  authors: Emily Burnside, Yeliz Demirci, Koen Rademaker, Liying Jin, Chang Lu, Robert Petryszak, Kenny Roberts, Elizabeth Tuck, Zoi Katsirea, Adam Velenosi, Brian Kwon, Kazu R.S., Sina Stern, Oliver Gould, Jimmy Lee, Martin Prete, Julio Saez-Rodriguez, Jovan Tanevski, Frank Bradke, Omer Bayraktar
+  link:
+    url:
+    display: "Submitted to Cell (November 2026)"
+  highlight: 1
+
 - title: "Single-nucleus regulatory mapping reveals drivers of oligodendrocyte and OPC dysfunctional states in Alzheimer's disease"
   image:
   description: We combine multi-region single-nucleus RNA and chromatin accessibility data from human brain to map oligodendrocyte and oligodendrocyte progenitor cell (OPC) states in Alzheimer's disease, and infer the gene regulatory programmes that drive them.
@@ -60,15 +69,6 @@
     url:
     display: In preparation
   highlight: 1
-
-- title: "Spatiotemporally resolved molecular and cellular architecture of spinal cord injury"
-  image:
-  description: We map the cells of injured mouse and human spinal cord across space and time, combining Xenium spatial transcriptomics with multiome data through optimal transport (the DOT package). The study identifies cell subtypes and their interactions across injury zones.
-  authors: Emily R. Burnside, Yeliz Demirci, Jovan Tanevski, Chang Lu, Zoi Katsirea, Kenny Roberts, Guillaume P. Heger, Jimmy Lee, Kazu R.S., Elizabeth Tuck, Julio Saez-Rodriguez, Frank Bradke, Omer Bayraktar
-  link:
-    url:
-    display: In preparation
-  highlight: 0
 
 - title: "Modeling foot sole cutaneous afferents: FootSim"
   image: footsim.png
