@@ -1,10 +1,10 @@
-- title: "TDP-43 toxic gain of function links ALS, FTD and Alzheimer's Disease through splicing dysregulation"
+- title: "TDP-43 toxic gain of function links ALS, FTD and Alzheimer's disease via mis-splicing"
   image: tdp43_splicing.png
   description: In several cohorts, Alzheimer's disease brains with TDP-43 pathology show widespread mis-splicing, and TDP-43 pathology drives production of the APP751 and APP770 isoforms. Cytoplasmic TDP-43 co-sequesters the splicing regulators SCAF11, SRSF5 and TIAL1, which links ALS, FTD and Alzheimer's disease through shared splicing dysfunction.
   authors: Welmoed van Zuiden\*, Thea Meimoun\*, Chen Bar, Aviad Siany, Bar Abarbanel, Lihi Moshe, Nancy S Yacovzada, Emmanuel Amzallag, Aleksandar Rajkovic, Liat Alyagor, Eviatar Weizman, Manuela Neumann, Colin Smith, Karina McDade, Andrew Strange, Rodrigo Siqueira Kazu, Marcel Weinreich, Aron S Buchman, Yanling Wang, David A Bennett, Bingqing Zhao, Lixia Jiang, Joanna Bi, Michael P Snyder, Dmytro Morderer, Jorge Garcia Morato, Wilfried Rossoll, Madison M Reeves, Dennis W Dickson, Mercedes Prudencio, Peter T Nelson, Jonathan D Glass, Adam N Trautwig, Mingee Chung, Zachary T McEachin, Nicholas T Seyfried, Johnathan Cooper-Knock, Eran Hornstein (\*equal contribution)
   link:
-    url: https://doi.org/10.1101/2025.04.20.648873
-    display: "Accepted at Nature (2026). Preprint: bioRxiv 2025.04.20.648873"
+    url: https://doi.org/10.1038/s41586-026-11394-7
+    display: Nature (16 December 2026)
   highlight: 1
 
 - title: "Single-nucleus multiomic atlas of ALS primary motor cortex nominates neuroprotective WDR49-expressing astrocytes"
