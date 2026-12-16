@@ -111,7 +111,7 @@ permalink: /consulting/
 - PhD in Cybernetics from the University of Reading, then postdoctoral research at the Wellcome Sanger Institute and the University of Sheffield, with the Snyder Lab at Stanford University
 - Joint first author of the largest ALS multiome atlas to date, 788,330 nuclei from 70 donors, in revision at Nature Neuroscience
 - Built a 10x Xenium spatial transcriptomics pipeline for ALS/MND, glioblastoma and spinal cord injury
-- Papers in PNAS (68 citations) and iScience (23 citations, INSIGNEO prize), and co-author of a TDP-43 study accepted at Nature
+- Papers in PNAS (68 citations) and iScience (23 citations, INSIGNEO prize), and co-author of a TDP-43 study in Nature (2026)
 - Member of [Cambridge Neuroscience](https://neuroscience.cam.ac.uk/member/rodrigokazu/) and former postdoc in the [Bayraktar group](https://www.sanger.ac.uk/group/bayraktar-group/) at the Wellcome Sanger Institute
 
 </div>
