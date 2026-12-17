@@ -36,11 +36,11 @@
 
 - title: "Defining spinal cord injury at single cell spatial resolution in mice and humans"
   image:
-  description: We map the cells of injured mouse and human spinal cord across space and time, combining Xenium spatial transcriptomics with single-cell reference data through optimal transport (the DOT package). The study identifies cell subtypes and their interactions across injury zones.
+  description: We map the cells of injured mouse and human spinal cord across space and time, combining Xenium spatial transcriptomics with single-cell reference data through optimal transport (the DOT package). The study identifies cell subtypes and their interactions across injury zones. The data are open to browse in the SCI-Atlas portal at sciatlas.org.
   authors: Emily Burnside, Yeliz Demirci, Koen Rademaker, Liying Jin, Chang Lu, Robert Petryszak, Kenny Roberts, Elizabeth Tuck, Zoi Katsirea, Adam Velenosi, Brian Kwon, Kazu R.S., Sina Stern, Oliver Gould, Jimmy Lee, Martin Prete, Julio Saez-Rodriguez, Jovan Tanevski, Frank Bradke, Omer Bayraktar
   link:
-    url:
-    display: "Submitted to Cell (November 2026)"
+    url: https://doi.org/10.64898/2026.12.07.771879
+    display: "Submitted to Cell (November 2026). Preprint: bioRxiv 2026.12.07.771879"
   highlight: 1
 
 - title: "Single-nucleus regulatory mapping reveals drivers of oligodendrocyte and OPC dysfunctional states in Alzheimer's disease"
